@@ -1,0 +1,1 @@
+conda activete omic-course
